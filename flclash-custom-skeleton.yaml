@@ -26,7 +26,7 @@ proxy-groups:
   - REJECT
 - name: Claude
   type: select
-  icon: https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/claude.svg
+  icon: https://cdn.jsdelivr.net/gh/ZaneZhanghz/flclash-custom@main/icons/claude-orange.svg
   proxies:
   - 手动选择
   - 香港组
